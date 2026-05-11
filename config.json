@@ -1,0 +1,40 @@
+{
+  "library": {
+    "name": "",
+    "version": "",
+    "baseUrl": "",
+    "cssUrl": "",
+    "jsUrl": "",
+    "fontsUrl": ""
+  },
+  "sources": {
+    "demoSite": {
+      "url": "",
+      "componentListPath": "",
+      "componentPathPattern": "/components/{name}"
+    },
+    "docsSite": {
+      "url": "",
+      "componentPathPattern": "/docs/components/{name}"
+    },
+    "sourceFiles": {
+      "localPath": "",
+      "gitRepo": ""
+    }
+  },
+  "learn": {
+    "maxDepth": 2,
+    "screenshotComponents": true,
+    "extractCodeExamples": true,
+    "selectors": {
+      "codeBlock": "pre code, .code-example, .snippet",
+      "componentDemo": ".demo, .example, .preview, [class*='demo'], [class*='example']",
+      "componentName": "h1, h2, .component-name, .page-title",
+      "propsTable": "table, .props-table, .api-table"
+    }
+  },
+  "output": {
+    "dir": "./output",
+    "defaultFilename": "index.html"
+  }
+}
